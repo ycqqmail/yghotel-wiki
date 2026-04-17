@@ -1,0 +1,24 @@
+{
+  "id": "conv-1776334850892-0pap6ioad",
+  "providerId": "claude",
+  "title": "Ingest Argyle Resort Pingtan article",
+  "titleGenerationStatus": "success",
+  "createdAt": 1776334850892,
+  "updatedAt": 1776336883275,
+  "lastResponseAt": 1776336856604,
+  "sessionId": "c6e52bdc-e8a1-49a9-8d7f-b382a8bb5a71",
+  "providerState": {
+    "providerSessionId": "c6e52bdc-e8a1-49a9-8d7f-b382a8bb5a71"
+  },
+  "currentNote": "raw/2026-04-16_平潭金永雅阁度假酒店_龙王头沙滩店.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 335,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 89920,
+    "contextWindow": 200000,
+    "contextTokens": 90255,
+    "percentage": 45,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "conv-1776328843285-fh5zy70ar",
+  "providerId": "claude",
+  "title": "Install 5 Obsidian skills",
+  "titleGenerationStatus": "success",
+  "createdAt": 1776328843295,
+  "updatedAt": 1776334814275,
+  "lastResponseAt": 1776334770980,
+  "sessionId": "f5f43cd5-f319-4d58-8916-fdf021aeae96",
+  "providerState": {
+    "providerSessionId": "f5f43cd5-f319-4d58-8916-fdf021aeae96"
+  },
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}

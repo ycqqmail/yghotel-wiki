@@ -1,0 +1,24 @@
+{
+  "id": "conv-1776336900799-93k6tf4ro",
+  "providerId": "claude",
+  "title": "Ingest Ctrip hotel reviews",
+  "titleGenerationStatus": "success",
+  "createdAt": 1776336900799,
+  "updatedAt": 1776341426840,
+  "lastResponseAt": 1776341296396,
+  "sessionId": "12c7351e-8c83-4c10-a240-991b6e11f908",
+  "providerState": {
+    "providerSessionId": "12c7351e-8c83-4c10-a240-991b6e11f908"
+  },
+  "currentNote": "raw/2026-04-16_平潭金永雅阁度假酒店_龙王头沙滩店.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}

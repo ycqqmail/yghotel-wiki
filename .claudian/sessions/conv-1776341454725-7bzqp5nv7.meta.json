@@ -1,0 +1,24 @@
+{
+  "id": "conv-1776341454725-7bzqp5nv7",
+  "providerId": "claude",
+  "title": "Lint wiki knowledge base",
+  "titleGenerationStatus": "success",
+  "createdAt": 1776341454725,
+  "updatedAt": 1776429637229,
+  "lastResponseAt": 1776429637229,
+  "sessionId": "2998a91b-b9fc-477e-bac7-202f6837d67a",
+  "providerState": {
+    "providerSessionId": "2998a91b-b9fc-477e-bac7-202f6837d67a"
+  },
+  "currentNote": "raw/2026-04-16_平潭金永雅阁度假酒店_龙王头沙滩店.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 300,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 70016,
+    "contextWindow": 200000,
+    "contextTokens": 70316,
+    "percentage": 35,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Wiki Overview</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 { color: #2c3e50; margin-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; margin-bottom: 15px; }
+        h3 { color: #7f8c8d; margin-top: 20px; margin-bottom: 10px; }
+        a { color: #3498db; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        ul, ol { margin-left: 20px; margin-bottom: 15px; }
+        li { margin-bottom: 5px; }
+        code {
+            background: #f8f9fa;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        pre {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th { background: #f2f2f2; }
+        .nav {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .nav a { margin-right: 15px; }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #f0f0f0;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        .back-to-index {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 5px 10px;
+            background: #f8f9fa;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">YGHotel知识库</a></h1>
+        <div class="nav">
+            <a href="index.html">首页</a>
+            <a href="overview.html">概览</a>
+            <a href="来源-index.html">来源</a>
+            <a href="实体-index.html">实体</a>
+        </div>
+    </header>
+
+    <main>
+        <hr />
+<p>title: LLM Wiki Overview
+type: overview
+created: 2026-04-16
+updated: 2026-04-16
+tags: [overview, meta]
+related: <a href="index.html">index</a>, <a href="log.html">log</a></p>
+<hr />
+<h1>LLM Wiki Overview</h1>
+<p>This is a personal knowledge base built and maintained by LLMs (specifically Claudian, an AI assistant specialized in Obsidian vault management). The wiki follows the <strong>LLM Wiki pattern</strong> described in the original concept document.</p>
+<h2>Purpose</h2>
+<p>To accumulate and synthesize knowledge over time, with the LLM handling the bookkeeping (summarizing, cross-referencing, updating pages) so you can focus on curating sources, asking questions, and thinking about what it all means.</p>
+<h2>Architecture</h2>
+<p>Three layers:
+1. <strong>Raw sources</strong> (<code>raw/</code>) - Your curated collection of source documents (immutable)
+2. <strong>The wiki</strong> (<code>wiki/</code>) - LLM-generated markdown pages (this layer)
+3. <strong>The schema</strong> (<code>CLAUDE.md</code>) - Instructions for the LLM on how to maintain the wiki</p>
+<h2>Current Status</h2>
+<ul>
+<li><strong>Initialized</strong>: 2026-04-16</li>
+<li><strong>Sources</strong>: 6（详见<a href="index.html">index</a>）</li>
+<li><strong>Entities</strong>: 5（详见<a href="index.html">index</a>）</li>
+<li><strong>Concepts</strong>: 0（根据wiki创建规则，概念需在≥2篇不同来源中出现时才创建）</li>
+<li><strong>Analyses</strong>: 0</li>
+</ul>
+<p>This wiki is just starting. To begin building knowledge:</p>
+<ol>
+<li>Add a source document to <code>raw/articles/</code> or <code>raw/notes/</code></li>
+<li>Ask the LLM to ingest it: <code>ingest path/to/source.md</code></li>
+<li>Browse the updated wiki pages in Obsidian</li>
+<li>Ask questions about the content</li>
+</ol>
+<h2>Key Features</h2>
+<ul>
+<li><strong>Persistent knowledge</strong>: The wiki accumulates and compounds over time</li>
+<li><strong>Automatic cross-referencing</strong>: LLM maintains links between related pages</li>
+<li><strong>Health checks</strong>: Periodic linting to find contradictions, stale claims, orphans</li>
+<li><strong>Query answering</strong>: Ask questions against the synthesized knowledge base</li>
+<li><strong>Answer filing</strong>: Valuable answers can be filed back into the wiki as new pages</li>
+</ul>
+<h2>Workflows</h2>
+<h3>Ingesting Sources</h3>
+<ol>
+<li>Add source to <code>raw/</code></li>
+<li>LLM reads, summarizes, extracts entities/concepts</li>
+<li>Creates/updates relevant wiki pages</li>
+<li>Updates index and log</li>
+</ol>
+<h3>Asking Questions</h3>
+<ol>
+<li>Ask a question about the knowledge</li>
+<li>LLM searches index, reads relevant pages</li>
+<li>Answers with citations to wiki pages</li>
+<li>Optionally files answer as new analysis page</li>
+</ol>
+<h3>Maintenance</h3>
+<ol>
+<li>Run <code>lint</code> to check wiki health</li>
+<li>Review orphan pages, stale claims</li>
+<li>Update overview and index as needed</li>
+</ol>
+<h2>Getting Started</h2>
+<ol>
+<li><strong>Add your first source</strong>: Save an article, paper, or note to <code>raw/</code></li>
+<li><strong>Ingest it</strong>: <code>ingest raw/articles/your-article.md</code></li>
+<li><strong>Explore</strong>: Check the created pages in <code>wiki/</code></li>
+<li><strong>Ask questions</strong>: "What are the main points of <a href="article-name.html">article-name</a>?"</li>
+<li><strong>Build gradually</strong>: Add sources one at a time, staying involved</li>
+</ol>
+<h2>Tools &amp; Configuration</h2>
+<ul>
+<li><strong>Obsidian</strong>: Primary interface for browsing the wiki</li>
+<li><strong>Graph view</strong>: Visualize connections between pages</li>
+<li><strong>Dataview</strong>: Query pages by frontmatter (if enabled)</li>
+<li><strong>Web Clipper</strong>: Browser extension to save web articles as markdown</li>
+<li><strong>Image handling</strong>: Download images to <code>raw/assets/</code> for local reference</li>
+</ul>
+<h2>Related Pages</h2>
+<ul>
+<li><a href="index.html">index</a> - Catalog of all wiki pages</li>
+<li><a href="log.html">log</a> - Chronological activity log</li>
+<li><a href="CLAUDE.md.html">CLAUDE.md</a> - Schema and instructions for the LLM</li>
+</ul>
+<hr />
+<p><em>This wiki is maintained by Claudian. Last updated: 2026-04-16</em></p>
+    </main>
+
+    <footer class="footer">
+        <p>由Obsidian知识库生成 | 最后更新: 2026-04-16</p>
+        <p>使用Claudian AI助手维护 | <a href="log.html">查看更新日志</a></p>
+    </footer>
+</body>
+</html>

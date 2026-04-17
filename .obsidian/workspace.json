@@ -1,0 +1,280 @@
+{
+  "main": {
+    "id": "b284ee68a43f262e",
+    "type": "split",
+    "children": [
+      {
+        "id": "8f3bf665e9671ed3",
+        "type": "tabs",
+        "dimension": 40.784671532846716,
+        "children": [
+          {
+            "id": "ac68ac0a662139e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
+          },
+          {
+            "id": "ae7269eabe7358d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DEPLOYMENT_GUIDE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DEPLOYMENT_GUIDE"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "705afbaea4094612",
+        "type": "tabs",
+        "dimension": 59.215328467153284,
+        "children": [
+          {
+            "id": "d4dc8796b09ad4cd",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a50ca53a9196877f",
+    "type": "split",
+    "children": [
+      {
+        "id": "28d885fa7d99c044",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f73e0b71a1821462",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "0257793d9115c62b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "41f9bd697bed4287",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6e3885ca5fc2d7a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b28ecdd25771b27",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "27fdf2bf4b085121",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "欢迎.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "欢迎 的反向链接列表"
+            }
+          },
+          {
+            "id": "3d635d12cd7bc342",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "欢迎.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "欢迎 的出链列表"
+            }
+          },
+          {
+            "id": "39f2458d0fbddca4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "3233ae1239a6040a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "2497b2efce442fc3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "欢迎.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "欢迎 的大纲"
+            }
+          },
+          {
+            "id": "1cd3ff3281290e24",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 479.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian42-brat:BRAT": false,
+      "claudian:Open Claudian": false
+    }
+  },
+  "active": "1cd3ff3281290e24",
+  "lastOpenFiles": [
+    "wiki/index.md",
+    "DEPLOYMENT_GUIDE.md",
+    "docs/来源/2026-04-16 酒店巡礼｜福建平潭金永雅阁度假酒店.html",
+    "docs/来源/2026-04-16 福建平潭金永雅阁酒店有限公司.html",
+    "docs/来源/2026-04-16 易游网-平潭金永雅阁度假酒店.html",
+    "docs/来源/2026-04-16 搜狐 - 平潭金永雅阁度假酒店五周年宣传文章.html",
+    "docs/来源/2026-04-16 平潭金永雅阁度假酒店(龙王头沙滩店).html",
+    "docs/来源/2026-04-16 Trip.com - Argyle Resort Pingtan (平潭金永雅阁度假酒店).html",
+    "docs/来源",
+    "docs/实体/龙王头沙滩.html",
+    "docs/实体/雅阁酒店集团.html",
+    "docs/实体/赵尊.html",
+    "早餐.md",
+    "wiki/log.md",
+    "wiki/overview.md",
+    "wiki/实体/Trip.com.md",
+    "wiki/实体/赵尊.md",
+    "raw/2026-04-16_平潭金永雅阁度假酒店_龙王头沙滩店.md",
+    "wiki/实体/福建平潭金永雅阁酒店有限公司.md",
+    "wiki/实体/亚洲沙滩排球锦标赛.md",
+    "wiki/实体/易游网.md",
+    "wiki/实体/福州.md",
+    "wiki/实体/福州长乐国际机场.md",
+    "wiki/实体/平潭综合实验区.md",
+    "wiki/实体/福建省金永酒店管理有限公司.md",
+    "wiki/实体/平潭站.md",
+    "wiki/实体/平潭岛.md",
+    "wiki/实体/龙王头沙滩.md",
+    "wiki/来源/2026-04-16 搜狐 - 平潭金永雅阁度假酒店五周年宣传文章.md",
+    "raw/素材/sohu_restaurant2.jpg",
+    "raw/素材/sohu_restaurant1.jpg",
+    "raw/素材/sohu_hotel_room.jpg",
+    "raw/素材/sohu_hotel_exterior.jpg",
+    "raw/素材/sohu_pingtan_island.jpg",
+    "raw/2026-04-16_搜狐_平潭金永雅阁度假酒店五周年宣传文章.md",
+    "raw/素材/trip_hotel_image.jpg",
+    "wiki/实体/平潭县.md",
+    "wiki/来源/2026-04-16 Trip.com - Argyle Resort Pingtan (平潭金永雅阁度假酒店).md",
+    "raw/2026-04-16_Trip.com_Argyle_Resort_Pingtan.md",
+    "raw/2026-04-16_易游网-平潭金永雅阁度假酒店.md",
+    "wiki/来源/2026-04-16 易游网-平潭金永雅阁度假酒店.md",
+    "wiki/实体/雅阁酒店集团.md",
+    "raw/素材/weibo_avatar.jpg",
+    "raw/素材/weibo_hotel_image.jpg",
+    "raw/素材/baike_subscribe.png",
+    "raw/素材/hotel_image.jpg"
+  ]
+}
