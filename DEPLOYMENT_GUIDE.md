@@ -79,8 +79,23 @@
 ## 维护与更新
 
 当您更新wiki后，重新生成网站：
+
+### 方法1：使用批处理文件（推荐）
 ```bash
 cd C:\cxxwiki\yghotel
+双击运行 generate_site.bat
+```
+
+### 方法2：使用系统Python（如果方法1失败）
+```bash
+cd C:\cxxwiki\yghotel
+"C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe" generate_site.py
+```
+
+### 方法3：安装依赖后使用默认Python
+```bash
+cd C:\cxxwiki\yghotel
+pip install -r requirements.txt
 python generate_site.py
 ```
 
@@ -97,6 +112,11 @@ python generate_site.py
 - `docs/来源/` - 所有来源页面（6个）
 
 ## 问题排查
+
+**Python模块错误**：如果出现"ModuleNotFoundError: No module named 'markdown'"
+- 方法1：双击运行 `generate_site.bat`
+- 方法2：使用系统Python：`"C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe" generate_site.py`
+- 方法3：安装依赖：`pip install markdown` 或 `pip install -r requirements.txt`
 
 **链接404错误**：确保文件路径正确，中文文件名可能在某些服务器上有编码问题
 **样式丢失**：确保所有文件在同一目录下，CSS是内联的

@@ -7,8 +7,18 @@ Converts markdown files with wikilinks to HTML static site
 import os
 import re
 import shutil
+import sys
 from pathlib import Path
-import markdown
+
+try:
+    import markdown
+except ImportError:
+    print("错误：缺少 markdown 模块。")
+    print("请安装依赖：pip install markdown")
+    print("或者使用系统Python运行：")
+    print('  "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" generate_site.py')
+    print("或者双击运行 generate_site.bat")
+    sys.exit(1)
 
 def convert_wikilinks_to_markdown(content):
     """
@@ -212,8 +222,8 @@ def main():
         print(f"已转换: {rel_path} → {output_path.relative_to(output_dir)}")
 
     # Create category indices
-    entity_files = [f for f in md_files if 'wiki/实体/' in f]
-    source_files = [f for f in md_files if 'wiki/来源/' in f]
+    entity_files = [f for f in md_files if '实体' in f and 'wiki' in f]
+    source_files = [f for f in md_files if '来源' in f and 'wiki' in f]
 
     # Entity index
     if entity_files:
